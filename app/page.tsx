@@ -57,6 +57,20 @@ export default function Home() {
    <header className="resume-heading resume-heading-row"><div><p className="eyebrow"><span className="num">04</span> / EXPERIENCE</p><h2>{l('工作經歷','Work experience')}<span className="green-dot">.</span></h2></div><p className="resume-tagline">Where I've <em>made an impact.</em></p></header>
    <div className="resume-timeline">{experiences.map((job,i)=><article className="resume-job" key={job.company}><div className="resume-job-time"><span className="resume-job-index" aria-hidden="true">0{i+1}</span><div><p>{t(job.period)}</p><span className="resume-tenure">{t(job.tenure)}</span></div></div><div className="resume-job-body"><p className="resume-job-role">{t(job.role)}</p><h3>{t(job.company).replace(/\n/g,' ')}</h3>{job.department&&<p className="resume-job-dept">{job.department}</p>}<p className="resume-job-description">{t(job.description)}</p></div></article>)}</div>
   </div></section>
-  <section className="section contact-section" id="contact"><div className="shell"><p className="eyebrow"><span className="num">05</span> / CONNECT</p><h2>LET'S MAKE<br/><em>IT HAPPEN.</em></h2><p>{t("有合作想法、工作機會，或只是想交流？")}<br/>{t("歡迎填寫表單或透過社群與我聯繫。")}</p><ContactForm/><div className="social-links"><a href="https://www.linkedin.com/in/laypan0310/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/laypan" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="https://www.instagram.com/laypan0310/" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a><a href="https://www.facebook.com/laypan.tw" target="_blank" rel="noopener noreferrer">Facebook <span>↗</span></a></div><div className="footer-bottom"><span className="footer-mark">RP<span>_</span></span><span>© {new Date().getFullYear()} RAY PAN. BUILT BEYOND THE CODE.</span><a href="#top">BACK TO TOP ↑</a></div></div></section>
+  <section className="section contact-section compact-contact" id="contact">
+   <div className="shell resume-shell">
+    <div className="contact-layout">
+     <header className="resume-heading contact-intro"><p className="eyebrow"><span className="num">05</span> / CONNECT</p><h2>{l('與我聯繫','Get in touch')}<span className="green-dot">.</span></h2><p className="resume-tagline">Let's make <em>it happen.</em></p><p className="contact-intro-copy">{t("有合作想法、工作機會，或只是想交流？")}<br/>{t("歡迎填寫表單或透過社群與我聯繫。")}</p></header>
+     <div className="contact-form-panel"><ContactForm/></div>
+     <div className="contact-social-panel"><h3>{l('社群與專業連結','Social & professional links')}</h3><div className="social-links">{[
+      {name:'LinkedIn',href:'https://www.linkedin.com/in/laypan0310/',zh:'職涯與專業交流',en:'Professional network'},
+      {name:'GitHub',href:'https://github.com/laypan',zh:'程式碼與開發作品',en:'Code & projects'},
+      {name:'Instagram',href:'https://www.instagram.com/laypan0310/',zh:'生活與創作',en:'Life & creativity'},
+      {name:'Facebook',href:'https://www.facebook.com/laypan.tw',zh:'社群交流',en:'Social network'}
+     ].map(s=><a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name+' — '+l('在新分頁開啟','Opens in a new tab')}><div><strong>{s.name}</strong><small>{l(s.zh,s.en)}</small></div><span aria-hidden="true">↗</span></a>)}</div></div>
+    </div>
+    <footer className="footer-bottom"><span className="footer-mark">RP<span>_</span></span><span className="contact-copyright">© {new Date().getFullYear()} RAY PAN. BUILT BEYOND THE CODE.</span><a href="#top">{l('回到頂部','BACK TO TOP')} ↑</a></footer>
+   </div>
+  </section>
  </main>
 }
