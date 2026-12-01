@@ -36,7 +36,7 @@ export default function Home() {
   </section>
   <div className="ticker" aria-hidden="true"><div>CREATIVE DEVELOPMENT <span>✳</span> FRONTEND ENGINEERING <span>✳</span> DESIGN THINKING <span>✳</span> AI APPLICATIONS <span>✳</span></div></div>
   <section className="section projects-section shell" id="projects">
-   <div className="section-heading"><div><p className="eyebrow"><span className="num">01</span> / SELECTED WORK</p><h2>Ideas turned<br/><em>into reality.</em></h2></div><div className="heading-side"><p>{t("每一個作品，都是設計與技術合作的成果。")}<br/>{t("從大型跨境服務到金融與企業品牌網站。")}</p><span className="count-pill">{String(projects.length).padStart(2,'0')} PROJECTS</span></div></div>
+   <div className="section-heading"><div><p className="eyebrow"><span className="num">01</span> / SELECTED WORK</p><h2>Ideas turned<br/><em>into reality.</em></h2></div><div className="heading-side"><p>{t("每一個作品，都是設計與技術合作的成果。")}<br/>{l("從比比昂跨境電商平台到企業與品牌網站。","From Bibian cross-border commerce to corporate and brand websites.")}</p><span className="count-pill">{String(projects.length).padStart(2,'0')} PROJECTS</span></div></div>
    <WorkGrid />
   </section>
   <section className="section about-section resume-about" id="about"><div className="shell resume-shell">

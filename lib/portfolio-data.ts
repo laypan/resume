@@ -311,26 +311,7 @@ export const projects: Project[] = [
       '/images/projects/skyblue-inn-room.png',
     ],
   },
-  {
-    id: 'rakuten-card-hokkaido',
-    title: '樂天信用卡 特輯頁',
-    category: 'rakuten',
-    description:
-      '結合北海道旅遊內容與信用卡優惠的主題特輯頁，透過大型視覺與情境內容引導使用者探索相關權益。',
-    tech: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'RWD'],
-    image: '/images/projects/rakuten-card-hokkaido.png',
-    link: 'https://www.card.rakuten.com.tw/corp/japan-benefit/ad.xhtml?code=a003&l-id=corp_pc_jpbenefit_deep3_a003_banner',
-    role: '網頁設計師',
-    overview:
-      '樂天信用卡北海道特輯以在地旅遊體驗為主題，結合私房景點、交通方式、旅遊內容與刷卡優惠，透過鮮明的主視覺及內容導覽，讓使用者在規劃行程時同步掌握信用卡相關權益。',
-    highlights: [
-      '設計北海道旅遊主題的活動頁視覺與版面。',
-      '整合在地景點、旅遊方式及信用卡優惠資訊。',
-      '以大型主視覺與分區內容強化主題故事及閱讀動線。',
-      '銜接樂天信用卡既有導覽與申辦、登入入口。',
-    ],
-    gallery: ['/images/projects/rakuten-card-hokkaido.png'],
-  },
+
 ]
 
 export const navItems = [

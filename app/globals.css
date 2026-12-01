@@ -208,3 +208,17 @@
 @media(max-width:1000px){.compact-contact .contact-layout{gap:18px 24px;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
 @media(max-width:760px){.compact-contact .contact-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "form" "social";gap:18px}.compact-contact .contact-intro-copy{margin-top:10px}.compact-contact .contact-form h3{font-size:18px}.compact-contact .contact-fields{grid-template-columns:minmax(0,1fr);gap:0}.compact-contact .footer-bottom{margin-top:24px;padding:16px 0;gap:10px}.compact-contact .contact-copyright{flex:1;min-width:0;line-height:1.5}.compact-contact .social-links a{padding:11px}.compact-contact .social-links strong{font-size:13px}}
 @media(max-width:340px){.compact-contact .social-links{grid-template-columns:minmax(0,1fr)}}
+
+/* Portfolio career collections */
+.projects-section .work-groups{display:grid;gap:40px}
+.projects-section .work-group{min-width:0}
+.projects-section .work-group-header{display:flex;align-items:end;justify-content:space-between;gap:16px;padding:18px 20px;margin-bottom:18px;border:1px solid #35463f;border-left:3px solid var(--acid);border-radius:6px;background:#101b1a}
+.projects-section .work-group-bibian .work-group-header{background:linear-gradient(110deg,#192a20,#101b1a)}
+.work-group-label{font-size:11px;letter-spacing:.1em;font-weight:800;color:var(--acid);margin:0 0 6px}
+.work-group-header h3{font-size:clamp(22px,2.4vw,32px);line-height:1.35;font-weight:800;margin:0}
+.work-group-description{font-size:14px;line-height:1.65;color:#c5d2cb;margin:6px 0 0}
+.work-group-meta{display:flex;flex-direction:column;align-items:end;gap:6px;flex:none;font-size:12px;color:#b8c9c0}
+.work-group-meta strong{color:var(--acid);font-size:13px}
+.projects-section .work-group-bibian .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:1101px){.projects-section .work-group-corporate .project-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.projects-section .work-group-corporate .project-card{grid-column:span 2}.projects-section .work-group-corporate .project-card:nth-child(n+4){grid-column:span 3}}
+@media(max-width:760px){.projects-section .work-groups{gap:28px}.projects-section .work-group-header{align-items:start;flex-direction:column;padding:14px;gap:10px}.work-group-meta{flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px}.projects-section .work-group-bibian .project-grid{grid-template-columns:minmax(0,1fr)}}
