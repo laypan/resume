@@ -18,7 +18,7 @@ export function Portfolio() {
               key={`${project.title}-${index}`}
               className="group overflow-hidden border-border p-0 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
-              <div className="aspect-[3/2] overflow-hidden bg-muted">
+              <Link href={`/portfolio/${project.id}`} className="block aspect-[3/2] overflow-hidden bg-muted">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={project.image || '/placeholder.svg'}
@@ -29,7 +29,7 @@ export function Portfolio() {
                       : 'object-cover'
                   }`}
                 />
-              </div>
+              </Link>
               <CardContent className="p-5">
                 <h3 className="text-lg font-semibold text-foreground">
                   {project.title}

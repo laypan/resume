@@ -166,3 +166,7 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Beyond the Code — portfolio V5 */
+:root, .dark { color-scheme: dark; --background:#101210; --foreground:#f4f5ef; --card:#181c18; --card-foreground:#f4f5ef; --primary:#c6fa55; --primary-foreground:#101210; --secondary:#151915; --secondary-foreground:#e6ebdf; --muted:#222822; --muted-foreground:#b3bdb0; --accent:#293322; --accent-foreground:#d0fa80; --border:#343d32; --input:#343d32; --ring:#c6fa55; }
+body { background:var(--background); } a:focus-visible,button:focus-visible { outline:2px solid #c6fa55; outline-offset:4px; } .v5-hero { background:radial-gradient(ellipse at 85% 45%,#303b26 0%,#101210 65%); } .v5-hero img { mask-image:linear-gradient(to bottom,black 85%,transparent); } 

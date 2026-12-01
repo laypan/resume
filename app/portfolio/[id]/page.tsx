@@ -100,7 +100,7 @@ export default async function ProjectDetailPage({
           <img
             src={project.image || '/placeholder.svg'}
             alt={`${project.title} 主視覺`}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-contain"
           />
         </div>
 
