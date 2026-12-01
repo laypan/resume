@@ -1,0 +1,5 @@
+'use client'
+import {useState} from 'react'
+import Link from 'next/link'
+import {projects,categoryLabels,type ProjectCategory} from '@/lib/portfolio-data'
+export function WorkGrid(){const [filter,setFilter]=useState<ProjectCategory|'all'>('all');return <><div className="filters">{(['all','ai','bibian','rakuten','corporate'] as const).map(k=><button key={k} aria-pressed={filter===k} onClick={()=>setFilter(k)}>{k==='all'?'全部':categoryLabels[k]}</button>)}</div><div className="work-grid">{projects.filter(p=>filter==='all'||p.category===filter).map((p,i)=><Link className="work-tile" key={p.id} href={'/portfolio/'+p.id}><div className="work-image"><img loading="lazy" src={p.image} alt={p.title}/></div><div className="work-meta"><span className="eyebrow">{categoryLabels[p.category]}</span><span>↗</span></div><h3>{p.title}</h3><p>{p.description}</p><div className="brand-tags">{p.tech.map(t=><span key={t}>{t}</span>)}</div></Link>)}</div></>}

@@ -1,24 +1,4 @@
-import { Navbar } from '@/components/navbar'
-import { Hero } from '@/components/hero'
-import { About } from '@/components/about'
-import { Experience } from '@/components/experience'
-import { Portfolio } from '@/components/portfolio'
-
-export default function Page() {
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Experience />
-        <Portfolio />
-      </main>
-      <footer id="contact" className="border-t border-border bg-background px-6 py-16 text-center text-foreground"><h2 className="text-3xl font-black">Let’s connect.</h2><div className="my-6 flex flex-wrap justify-center gap-6 text-primary">{[["Facebook","https://www.facebook.com/laypan.tw"],["Instagram","https://www.instagram.com/laypan0310/"],["LinkedIn","https://www.linkedin.com/in/laypan0310/"],["GitHub","https://github.com/laypan"]].map(([label,url])=><a key={label} href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a>)}</div>
-        <p className="text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Ray Pan · 前端網頁設計師／前端工程師
-        </p>
-      </footer>
-    </>
-  )
-}
+import { experiences,skills,projects } from '@/lib/portfolio-data'
+import { WorkGrid } from '@/components/work-grid'
+import Link from 'next/link'
+export default function Home(){return <main className="brand"><header className="brand-nav"><Link href="/" className="wordmark">RP<span>.</span></Link><nav><a href="#work">作品</a><a href="#about">關於</a><a href="#career">經歷</a><a href="#contact">聯絡 ↗</a></nav></header><section className="brand-hero shell"><div><p className="eyebrow">TAIWAN / FRONTEND & AI APPLICATIONS</p><h1>Beyond<br/><em>the Code.</em></h1><h2>Ray Pan 潘俊宇</h2><p className="lead">以設計理解人，以程式解決問題。超過十年的前端與網頁設計經驗，持續探索 AI 應用的可能性。</p><a className="brand-cta" href="#work">探索我的作品 ↘</a></div><figure><img src="/images/portrait.png" alt="Ray Pan"/><figcaption>01 / THE PERSON BEHIND THE CODE</figcaption></figure></section><div className="brand-strip"><span>DESIGN</span><span>DEVELOPMENT</span><span>AI APPLICATIONS</span></div><section id="work" className="shell brand-section"><p className="eyebrow">01 / SELECTED WORK</p><h2 className="display">Built with <em>purpose.</em></h2><p className="lead">從跨境電商、金融服務到企業品牌與 AI 應用。</p><WorkGrid/></section><section id="about" className="shell brand-section"><p className="eyebrow">02 / ABOUT ME</p><h2 className="display">Design meets <em>engineering.</em></h2><div className="brand-columns"><p className="lead">我專注於將視覺設計轉化為可維護、具備良好使用體驗的網站。以人為核心，結合前端技術與 AI 輔助開發，讓技術服務於實際需求。</p><div className="brand-tags">{skills.map(s=><span key={s}>{s}</span>)}</div></div></section><section id="career" className="shell brand-section"><p className="eyebrow">03 / CAREER</p><h2 className="display">The <em>journey.</em></h2>{experiences.map((e,i)=><article className="career-row" key={e.company}><span className="eyebrow">0{i+1}</span><div><h3>{e.company}</h3><p>{e.role} · {e.tenure}</p><p className="lead">{e.description}</p></div><span>{e.period}</span></article>)}</section><footer id="contact" className="shell brand-section"><p className="eyebrow">04 / CONTACT</p><h2 className="display">Let’s build <em>something.</em></h2><div className="socials">{[['LinkedIn','https://www.linkedin.com/in/laypan0310/'],['GitHub','https://github.com/laypan'],['Instagram','https://www.instagram.com/laypan0310/'],['Facebook','https://www.facebook.com/laypan.tw']].map(([n,u])=><a key={n} href={u} target="_blank" rel="noreferrer">{n} ↗</a>)}</div><p className="eyebrow">RAY PAN © 2026</p></footer></main>}
