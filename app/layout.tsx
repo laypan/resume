@@ -13,6 +13,7 @@ export const metadata:Metadata={
  alternates:{canonical:'/'},
  openGraph:{title:siteTitle,description:siteDescription,url:'/',type:'website',locale:'zh_TW',siteName:'Ray Pan Portfolio',images:[{url:'/images/social/portfolio-share-v1.jpg',width:1200,height:630,type:'image/jpeg',alt:'Ray Pan — Beyond the Code. Frontend Development, Web Design and AI Applications'}]},
  twitter:{card:'summary_large_image',title:siteTitle,description:siteDescription,images:[{url:'/images/social/portfolio-share-v1.jpg',alt:'Ray Pan — Beyond the Code.'}]},
+ icons:{icon:[{url:'/favicon.ico',sizes:'32x32',type:'image/x-icon'},{url:'/icon.svg',sizes:'any',type:'image/svg+xml'}],apple:[{url:'/rp-apple-touch-icon.png',sizes:'180x180',type:'image/png'}]},
  robots:{index:true,follow:true}
 }
 export const viewport:Viewport={themeColor:'#0a1111',colorScheme:'dark'}
