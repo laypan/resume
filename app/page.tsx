@@ -1,4 +1,46 @@
-import { experiences,skills,projects } from '@/lib/portfolio-data'
-import { WorkGrid } from '@/components/work-grid'
 import Link from 'next/link'
-export default function Home(){return <main className="brand"><header className="brand-nav"><Link href="/" className="wordmark">RP<span>.</span></Link><nav><a href="#work">作品</a><a href="#about">關於</a><a href="#career">經歷</a><a href="#contact">聯絡 ↗</a></nav></header><section className="brand-hero shell"><div><p className="eyebrow">TAIWAN / FRONTEND & AI APPLICATIONS</p><h1>Beyond<br/><em>the Code.</em></h1><h2>Ray Pan 潘俊宇</h2><p className="lead">以設計理解人，以程式解決問題。超過十年的前端與網頁設計經驗，持續探索 AI 應用的可能性。</p><a className="brand-cta" href="#work">探索我的作品 ↘</a></div><figure><img src="/images/portrait.png" alt="Ray Pan"/><figcaption>01 / THE PERSON BEHIND THE CODE</figcaption></figure></section><div className="brand-strip"><span>DESIGN</span><span>DEVELOPMENT</span><span>AI APPLICATIONS</span></div><section id="work" className="shell brand-section"><p className="eyebrow">01 / SELECTED WORK</p><h2 className="display">Built with <em>purpose.</em></h2><p className="lead">從跨境電商、金融服務到企業品牌與 AI 應用。</p><WorkGrid/></section><section id="about" className="shell brand-section"><p className="eyebrow">02 / ABOUT ME</p><h2 className="display">Design meets <em>engineering.</em></h2><div className="brand-columns"><p className="lead">我專注於將視覺設計轉化為可維護、具備良好使用體驗的網站。以人為核心，結合前端技術與 AI 輔助開發，讓技術服務於實際需求。</p><div className="brand-tags">{skills.map(s=><span key={s}>{s}</span>)}</div></div></section><section id="career" className="shell brand-section"><p className="eyebrow">03 / CAREER</p><h2 className="display">The <em>journey.</em></h2>{experiences.map((e,i)=><article className="career-row" key={e.company}><span className="eyebrow">0{i+1}</span><div><h3>{e.company}</h3><p>{e.role} · {e.tenure}</p><p className="lead">{e.description}</p></div><span>{e.period}</span></article>)}</section><footer id="contact" className="shell brand-section"><p className="eyebrow">04 / CONTACT</p><h2 className="display">Let’s build <em>something.</em></h2><div className="socials">{[['LinkedIn','https://www.linkedin.com/in/laypan0310/'],['GitHub','https://github.com/laypan'],['Instagram','https://www.instagram.com/laypan0310/'],['Facebook','https://www.facebook.com/laypan.tw']].map(([n,u])=><a key={n} href={u} target="_blank" rel="noreferrer">{n} ↗</a>)}</div><p className="eyebrow">RAY PAN © 2026</p></footer></main>}
+import { experiences, skills, projects } from '@/lib/portfolio-data'
+import { WorkGrid } from '@/components/work-grid'
+import { SiteHeader } from '@/components/site-header'
+
+export default function Home() {
+ const featured = projects.slice(0,3)
+ return <main id="top" className="portfolio-site">
+  <SiteHeader />
+  <section className="hero" aria-labelledby="hero-title">
+   <div className="hero-media" aria-hidden="true"><img src="/images/ray-portrait.webp" alt="" /></div>
+   <div className="hero-photo-vignette" aria-hidden="true"/>
+   <div className="hero-corner hero-corner-top" aria-hidden="true"/>
+   <div className="hero-corner hero-corner-bottom" aria-hidden="true"/>
+   <div className="hero-inner shell">
+    <div className="hero-copy">
+     <p className="code-label">&lt; Ray Pan /&gt;<span className="cursor">_</span></p>
+     <h1 id="hero-title"><span>BEYOND</span><span className="accent-line">THE CODE<span className="period">.</span></span></h1>
+     <p className="hero-name">潘俊宇 <span>Ray Pan</span></p>
+     <p className="hero-role">前端開發 <span>×</span> 網頁設計 <span>×</span> AI 應用</p>
+     <p className="hero-description">10+ 年實戰經驗，從跨境電商到金融服務，<br className="desktop-only"/>持續運用技術與 AI 打造更好的數位體驗。</p>
+     <div className="hero-stats" aria-label="專業概覽">
+      <div className="stat"><span className="stat-symbol" aria-hidden="true">&lt;/&gt;</span><strong>10<span>+</span></strong><small>年前端實戰經驗</small></div>
+      <div className="stat"><span className="stat-symbol" aria-hidden="true">◇</span><strong>02</strong><small>電商 × 金融產業</small></div>
+      <div className="stat"><span className="stat-symbol stat-ai" aria-hidden="true">✳</span><strong>AI</strong><small>持續進化的方向</small></div>
+     </div>
+     <div className="hero-actions"><a href="#projects" className="button-primary">探索作品 <span>↗</span></a><a href="#about" className="text-link">認識 Ray <span>↘</span></a></div>
+    </div>
+    <div className="hero-bottom-tag"><span>// Frontend Developer</span> / Web Designer / AI Explorer</div>
+   </div>
+   <a className="hero-scroll" href="#projects" aria-label="向下捲動探索作品">SCROLL TO EXPLORE <span>↓</span></a>
+  </section>
+  <div className="ticker" aria-hidden="true"><div>CREATIVE DEVELOPMENT <span>✳</span> FRONTEND ENGINEERING <span>✳</span> DESIGN THINKING <span>✳</span> AI APPLICATIONS <span>✳</span></div></div>
+  <section className="section projects-section shell" id="projects">
+   <div className="section-heading"><div><p className="eyebrow"><span className="num">01</span> / SELECTED WORK</p><h2>Ideas turned<br/><em>into reality.</em></h2></div><div className="heading-side"><p>每一個作品，都是設計與技術合作的成果。<br/>從大型跨境服務到品牌網站及 AI 平台。</p><span className="count-pill">{String(projects.length).padStart(2,'0')} PROJECTS</span></div></div>
+   <WorkGrid />
+  </section>
+  <section className="section about-section" id="about"><div className="shell about-layout">
+   <div className="about-title"><p className="eyebrow"><span className="num">02</span> / WHO I AM</p><h2>DESIGN<br/><em>MEETS</em><br/>LOGIC.</h2><div className="about-outline">RP_</div></div>
+   <div className="about-content"><p className="intro-overline">HELLO, I'M RAY PAN.</p><h3>我相信，好的網站不只是能運作，<br/>更要讓人願意使用。</h3><p>擁有超過十年的前端開發與網頁設計經驗，曾參與大型跨境電商、金融服務及不同產業的網站製作。熟悉從需求溝通、視覺實作到長期維護的完整過程。</p><p>現在持續學習 AI 應用與自動化技術，以既有前端專長為基礎，探索更有效率的產品開發方式。</p><div className="principles"><div><b>01</b><span>以使用者為中心</span></div><div><b>02</b><span>設計與工程並重</span></div><div><b>03</b><span>持續學習與進化</span></div></div></div>
+  </div></section>
+  <section className="section expertise-section shell" id="expertise"><div className="section-heading"><div><p className="eyebrow"><span className="num">03</span> / MY TOOLKIT</p><h2>Tools are good.<br/><em>Thinking is better.</em></h2></div></div><div className="expertise-layout"><div className="expertise-categories"><article><span>01 / DEVELOPMENT</span><h3>前端工程</h3><p>從響應式版面、功能實作到跨瀏覽器相容與維運。</p></article><article><span>02 / DESIGN</span><h3>網頁設計</h3><p>兼顧資訊架構、視覺傳達及實際使用體驗。</p></article><article><span>03 / NEXT CHAPTER</span><h3>AI 應用</h3><p>整合 AI 輔助開發與自動化思維，持續延伸專業能力。</p></article></div><div className="skill-cloud">{[...skills,'Next.js','TypeScript','Supabase','AI-Assisted Workflow'].map((skill,i)=><span key={skill} className={i%5===0?'hot':''}>{skill}</span>)}</div></div></section>
+  <section className="section journey-section" id="experience"><div className="shell"><div className="section-heading"><div><p className="eyebrow"><span className="num">04</span> / EXPERIENCE</p><h2>Where I've<br/><em>made an impact.</em></h2></div></div><div className="career-list">{experiences.map((job,i)=><article className="career-item" key={job.company}><span className="career-index">0{i+1}</span><div><p className="career-meta">{job.period} <span>· {job.tenure}</span></p><h3>{job.company}</h3><p className="career-position">{job.role}</p><p className="career-description">{job.description}</p></div><span className="career-arrow" aria-hidden="true">↗</span></article>)}</div></div></section>
+  <section className="section contact-section" id="contact"><div className="shell"><p className="eyebrow"><span className="num">05</span> / CONNECT</p><h2>LET'S MAKE<br/><em>IT HAPPEN.</em></h2><p>有合作想法、工作機會，或只是想交流？<br/>歡迎透過以下平台與我聯繫。</p><div className="social-links"><a href="https://www.linkedin.com/in/laypan0310/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/laypan" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="https://www.instagram.com/laypan0310/" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a><a href="https://www.facebook.com/laypan.tw" target="_blank" rel="noopener noreferrer">Facebook <span>↗</span></a></div><div className="footer-bottom"><span className="footer-mark">RP<span>_</span></span><span>© {new Date().getFullYear()} RAY PAN. BUILT BEYOND THE CODE.</span><a href="#top">BACK TO TOP ↑</a></div></div></section>
+ </main>
+}
