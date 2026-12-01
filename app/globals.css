@@ -130,3 +130,45 @@
 @media(max-width:900px){.case-reader-layout{grid-template-columns:1fr;gap:24px}.case-toc{position:static}.case-toc nav{display:flex;flex-wrap:wrap;gap:8px 20px;border-left:0;border-bottom:1px solid var(--line);padding:0 0 12px}.case-toc p{width:100%;margin:0}.case-toc a{padding:4px 0}}
 @media(max-width:760px){.case-reader{width:calc(100% - 36px);padding-top:22px}.case-breadcrumb{margin-bottom:24px}.case-reader-hero{grid-template-columns:1fr;gap:22px}.case-facts{padding:16px}.case-reader-cover{margin-bottom:28px}.case-reader-cover img{max-height:360px;padding:8px}.case-reader-section{padding-bottom:26px;margin-bottom:26px;scroll-margin-top:12px!important}.case-reader-prose{font-size:16px}.case-reader-highlights li{padding:13px;gap:6px}.case-reader-highlights p{font-size:15px}.case-image-grid{gap:10px}.case-image-caption{padding:9px;font-size:11px}.case-image-dialog{width:98vw;max-width:98vw;height:94dvh;max-height:94dvh}.case-image-viewport{padding:6px}.case-reader-pagination a{padding:14px}}
 @media(max-width:380px){.case-image-grid{grid-template-columns:1fr}}
+
+/* Home resume: compact, readable professional profile */
+.portfolio-site .resume-about,.portfolio-site .resume-expertise,.portfolio-site .resume-journey{padding-block:clamp(36px,5vw,72px)}
+.resume-shell{max-width:1200px;margin-inline:auto}
+.resume-heading .eyebrow{margin:0 0 9px}
+.resume-heading h2{font-family:var(--font-body);font-size:clamp(28px,3.3vw,46px);font-weight:800;line-height:1.25;letter-spacing:-.025em;margin:0}
+.resume-tagline{font-family:Arial,var(--font-body),sans-serif;font-size:clamp(15px,1.65vw,22px);line-height:1.4;color:#d2ded8;margin:8px 0 0;font-weight:700;letter-spacing:-.015em}
+.resume-tagline em{color:var(--acid)}
+.resume-about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.resume-about-stat{display:flex;align-items:center;gap:14px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.resume-about-stat strong{font-family:Arial,sans-serif;font-size:clamp(40px,4.2vw,58px);font-weight:900;line-height:1;white-space:nowrap}
+.resume-about-stat strong span{color:var(--acid)}
+.resume-about-stat>span{font-size:13px;line-height:1.5;color:#c5d2cb;max-width:20ch}
+.resume-about-copy{min-width:0}
+.resume-about-copy .intro-overline{margin:0 0 8px}
+.resume-about-copy h3{font-size:clamp(19px,2vw,26px);line-height:1.55;font-weight:800;margin:0 0 14px}
+.resume-about-copy>p:not(.intro-overline){font-size:16px;line-height:1.85;color:#d0dcd5;margin:0 0 12px;max-width:74ch}
+.resume-principles{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.resume-principles>div{display:flex;align-items:center;gap:8px;border:1px solid #40564a;background:#14221e;padding:8px 12px;border-radius:5px;font-size:13px;color:#e0e9e3}
+.resume-principles b{color:var(--acid);font-size:11px}
+.resume-heading-row{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
+.resume-heading-row .resume-tagline{text-align:right}
+.resume-skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.resume-skill-card{display:flex;flex-direction:column;min-width:0;border:1px solid #35463f;background:#101b1a;padding:20px;border-radius:8px}
+.resume-skill-label{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--acid);margin:0 0 6px}
+.resume-skill-card h3{font-size:21px;font-weight:800;line-height:1.4;margin:0 0 8px}
+.resume-skill-description{font-size:14px;line-height:1.75;color:#cbd8d0;margin:0 0 16px}
+.resume-skill-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.resume-skill-tags span{font-size:12px;line-height:1.5;border:1px solid #40564a;border-radius:4px;padding:4px 8px;color:#e0e9e3;overflow-wrap:anywhere}
+.resume-timeline{border-top:1px solid #35463f}
+.resume-job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.35fr);gap:clamp(24px,4vw,48px);padding:22px 0;border-bottom:1px solid #35463f;align-items:start}
+.resume-job-time{display:flex;gap:14px;align-items:start;min-width:0}
+.resume-job-index{display:grid;place-items:center;flex:none;width:30px;height:30px;border:1px solid #526a39;border-radius:50%;color:var(--acid);font-size:11px;font-weight:800}
+.resume-job-time p{font-size:14px;line-height:1.65;color:#e0e9e3;font-weight:600;margin:1px 0 7px}
+.resume-tenure{display:inline-block;font-size:12px;color:#c1d0c6;border:1px solid #40564a;border-radius:4px;padding:2px 8px}
+.resume-job-body{min-width:0}
+.resume-job-role{font-size:13px;font-weight:700;color:var(--acid);margin:0 0 4px}
+.resume-job-body h3{font-size:clamp(19px,2vw,25px);line-height:1.4;font-weight:800;margin:0 0 5px;overflow-wrap:anywhere}
+.resume-job-dept{font-size:12px;color:#aebdb6;margin:0 0 7px}
+.resume-job-description{font-size:15px;line-height:1.8;color:#d0dcd5;max-width:78ch;margin:7px 0 0}
+@media(max-width:1000px){.resume-about-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px}.resume-skill-card{padding:16px}.resume-job{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:24px}}
+@media(max-width:760px){.resume-about-grid{grid-template-columns:1fr;gap:20px}.resume-about-stat{margin-top:14px;padding-top:12px}.resume-heading-row{display:block;margin-bottom:18px}.resume-heading-row .resume-tagline{text-align:left}.resume-skill-grid{grid-template-columns:1fr;gap:10px}.resume-skill-card{padding:16px}.resume-skill-description{margin-bottom:12px}.resume-job{grid-template-columns:1fr;gap:10px;padding:18px 0}.resume-job-time{gap:9px;align-items:center}.resume-job-time>div{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}.resume-job-time p{margin:0;font-size:13px}.resume-job-index{width:26px;height:26px}.resume-job-body{padding-left:35px}.resume-job-description{font-size:14px}.resume-about-copy>p:not(.intro-overline){font-size:15px}.resume-principles{margin-top:14px;gap:6px}.resume-principles>div{padding:6px 9px}}

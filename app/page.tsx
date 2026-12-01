@@ -7,7 +7,8 @@ import { ContactForm } from '@/components/contact-form'
 import { SiteHeader } from '@/components/site-header'
 
 export default function Home() {
- const {t}=useLanguage()
+ const {t,locale}=useLanguage()
+ const l=(zh:string,en:string)=>locale==='en'?en:zh
  return <main id="top" className="portfolio-site">
   <SiteHeader />
   <section className="hero" aria-labelledby="hero-title">
@@ -38,12 +39,24 @@ export default function Home() {
    <div className="section-heading"><div><p className="eyebrow"><span className="num">01</span> / SELECTED WORK</p><h2>Ideas turned<br/><em>into reality.</em></h2></div><div className="heading-side"><p>{t("每一個作品，都是設計與技術合作的成果。")}<br/>{t("從大型跨境服務到金融與企業品牌網站。")}</p><span className="count-pill">{String(projects.length).padStart(2,'0')} PROJECTS</span></div></div>
    <WorkGrid />
   </section>
-  <section className="section about-section" id="about"><div className="shell about-layout">
-   <div className="about-title"><p className="eyebrow"><span className="num">02</span> / WHO I AM</p><h2>DESIGN<br/><em>MEETS</em><br/>LOGIC.</h2><div className="about-outline">RP_</div></div>
-   <div className="about-content"><p className="intro-overline">HELLO, I'M RAY PAN.</p><h3>{t("我相信，好的網站不只是能運作，")}<br/>{t("更要讓人願意使用。")}</h3><p>{t("擁有超過十年的前端開發與網頁設計經驗，曾參與大型跨境電商、金融服務及不同產業的網站製作。熟悉從需求溝通、視覺實作到長期維護的完整過程。")}</p><p>{t("現在持續學習 AI 應用與自動化技術，以既有前端專長為基礎，探索更有效率的產品開發方式。")}</p><div className="principles"><div><b>01</b><span>{t("以使用者為中心")}</span></div><div><b>02</b><span>{t("設計與工程並重")}</span></div><div><b>03</b><span>{t("持續學習與進化")}</span></div></div></div>
+  <section className="section about-section resume-about" id="about"><div className="shell resume-shell">
+   <div className="resume-about-grid">
+    <header className="resume-heading resume-about-heading"><p className="eyebrow"><span className="num">02</span> / WHO I AM</p><h2>{l('關於我','About me')}<span className="green-dot">.</span></h2><p className="resume-tagline">Design meets <em>logic.</em></p><div className="resume-about-stat"><strong>10<span>+</span></strong><span>{l('年前端與網頁設計經驗','Years in frontend & web design')}</span></div></header>
+    <div className="resume-about-copy"><p className="intro-overline">HELLO, I'M RAY PAN.</p><h3>{t("我相信，好的網站不只是能運作，")}{locale==='en'?' ':''}{t("更要讓人願意使用。")}</h3><p>{t("擁有超過十年的前端開發與網頁設計經驗，曾參與大型跨境電商、金融服務及不同產業的網站製作。熟悉從需求溝通、視覺實作到長期維護的完整過程。")}</p><p>{t("現在持續學習 AI 應用與自動化技術，以既有前端專長為基礎，探索更有效率的產品開發方式。")}</p><div className="resume-principles">{["以使用者為中心","設計與工程並重","持續學習與進化"].map((v,i)=><div key={v}><b>0{i+1}</b><span>{t(v)}</span></div>)}</div></div>
+   </div>
   </div></section>
-  <section className="section expertise-section shell" id="expertise"><div className="section-heading"><div><p className="eyebrow"><span className="num">03</span> / MY TOOLKIT</p><h2>Tools are good.<br/><em>Thinking is better.</em></h2></div></div><div className="expertise-layout"><div className="expertise-categories"><article><span>01 / DEVELOPMENT</span><h3>{t("前端工程")}</h3><p>{t("從響應式版面、功能實作到跨瀏覽器相容與維運。")}</p></article><article><span>02 / DESIGN</span><h3>{t("網頁設計")}</h3><p>{t("兼顧資訊架構、視覺傳達及實際使用體驗。")}</p></article><article><span>03 / NEXT CHAPTER</span><h3>{t("AI 應用")}</h3><p>{t("整合 AI 輔助開發與自動化思維，持續延伸專業能力。")}</p></article></div><div className="skill-cloud">{[...skills,'Next.js','TypeScript','Supabase','AI-Assisted Workflow'].map((skill,i)=><span key={skill} className={i%5===0?'hot':''}>{skill}</span>)}</div></div></section>
-  <section className="section journey-section" id="experience"><div className="shell"><div className="section-heading"><div><p className="eyebrow"><span className="num">04</span> / EXPERIENCE</p><h2>Where I've<br/><em>made an impact.</em></h2></div></div><div className="career-list">{experiences.map((job,i)=><article className="career-item" key={t(job.company)}><span className="career-index">0{i+1}</span><div><p className="career-meta">{t(job.period)} <span>· {t(job.tenure)}</span></p><h3>{t(job.company)}</h3><p className="career-position">{t(job.role)}</p><p className="career-description">{t(job.description)}</p></div><span className="career-arrow" aria-hidden="true">↗</span></article>)}</div></div></section>
+  <section className="section expertise-section resume-expertise shell" id="expertise"><div className="resume-shell">
+   <header className="resume-heading resume-heading-row"><div><p className="eyebrow"><span className="num">03</span> / MY TOOLKIT</p><h2>{l('專業技能','Technical skills')}<span className="green-dot">.</span></h2></div><p className="resume-tagline">Tools are good. <em>Thinking is better.</em></p></header>
+   <div className="resume-skill-grid">{[
+    {label:'DEVELOPMENT',title:'前端工程',description:'從響應式版面、功能實作到跨瀏覽器相容與維運。',tags:skills.filter(s=>!['WordPress','Figma'].includes(s))},
+    {label:'DESIGN',title:'網頁設計',description:'兼顧資訊架構、視覺傳達及實際使用體驗。',tags:skills.filter(s=>['WordPress','Figma'].includes(s))},
+    {label:'NEXT CHAPTER',title:'AI 應用',description:'整合 AI 輔助開發與自動化思維，持續延伸專業能力。',tags:['Next.js','TypeScript','Supabase','AI-Assisted Workflow']}
+   ].map((group,i)=><article className="resume-skill-card" key={group.label}><p className="resume-skill-label">0{i+1} / {group.label}</p><h3>{t(group.title)}</h3><p className="resume-skill-description">{t(group.description)}</p><div className="resume-skill-tags">{group.tags.map(s=><span key={s}>{s}</span>)}</div></article>)}</div>
+  </div></section>
+  <section className="section journey-section resume-journey" id="experience"><div className="shell resume-shell">
+   <header className="resume-heading resume-heading-row"><div><p className="eyebrow"><span className="num">04</span> / EXPERIENCE</p><h2>{l('工作經歷','Work experience')}<span className="green-dot">.</span></h2></div><p className="resume-tagline">Where I've <em>made an impact.</em></p></header>
+   <div className="resume-timeline">{experiences.map((job,i)=><article className="resume-job" key={job.company}><div className="resume-job-time"><span className="resume-job-index" aria-hidden="true">0{i+1}</span><div><p>{t(job.period)}</p><span className="resume-tenure">{t(job.tenure)}</span></div></div><div className="resume-job-body"><p className="resume-job-role">{t(job.role)}</p><h3>{t(job.company).replace(/\n/g,' ')}</h3>{job.department&&<p className="resume-job-dept">{job.department}</p>}<p className="resume-job-description">{t(job.description)}</p></div></article>)}</div>
+  </div></section>
   <section className="section contact-section" id="contact"><div className="shell"><p className="eyebrow"><span className="num">05</span> / CONNECT</p><h2>LET'S MAKE<br/><em>IT HAPPEN.</em></h2><p>{t("有合作想法、工作機會，或只是想交流？")}<br/>{t("歡迎填寫表單或透過社群與我聯繫。")}</p><ContactForm/><div className="social-links"><a href="https://www.linkedin.com/in/laypan0310/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/laypan" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="https://www.instagram.com/laypan0310/" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a><a href="https://www.facebook.com/laypan.tw" target="_blank" rel="noopener noreferrer">Facebook <span>↗</span></a></div><div className="footer-bottom"><span className="footer-mark">RP<span>_</span></span><span>© {new Date().getFullYear()} RAY PAN. BUILT BEYOND THE CODE.</span><a href="#top">BACK TO TOP ↑</a></div></div></section>
  </main>
 }
