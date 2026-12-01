@@ -220,5 +220,15 @@
 .work-group-meta{display:flex;flex-direction:column;align-items:end;gap:6px;flex:none;font-size:12px;color:#b8c9c0}
 .work-group-meta strong{color:var(--acid);font-size:13px}
 .projects-section .work-group-bibian .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:1101px){
+ .projects-section .work-group-bibian .project-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ .projects-section .work-group-bibian .project-info{padding:14px}
+ .projects-section .work-group-bibian .project-info h3{font-size:18px;overflow-wrap:anywhere}
+ .projects-section .work-group-bibian .project-info>p{font-size:13px;margin:6px 0 12px;line-height:1.7}
+ .projects-section .work-group-bibian .project-topline{letter-spacing:.04em;flex-wrap:wrap}
+ .projects-section .work-group-bibian .project-tech span{padding:3px 6px}
+ .projects-section .work-group-bibian .project-cta{margin-top:14px;padding-top:10px}
+}
+
 @media(min-width:1101px){.projects-section .work-group-corporate .project-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.projects-section .work-group-corporate .project-card{grid-column:span 2}.projects-section .work-group-corporate .project-card:nth-child(n+4){grid-column:span 3}}
 @media(max-width:760px){.projects-section .work-groups{gap:28px}.projects-section .work-group-header{align-items:start;flex-direction:column;padding:14px;gap:10px}.work-group-meta{flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px}.projects-section .work-group-bibian .project-grid{grid-template-columns:minmax(0,1fr)}}
