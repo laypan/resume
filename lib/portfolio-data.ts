@@ -83,7 +83,6 @@ export const categoryLabels: Record<ProjectCategory, string> = {
 }
 
 export const projects: Project[] = [
-  { id:'lyngua', title:'Lyngua AI 英語師生媒合平台（開發中）', category:'ai', description:'結合英語學習需求與教師條件的智慧媒合平台，目前開發中。', tech:['Next.js','TypeScript','Tailwind CSS','Supabase','AI'], image:'/images/projects/lyngua.svg', link:'https://lyngua.vercel.app/', role:'系統開發者', overview:'以英語師生媒合、課程預約及營運管理為核心的開發中專案。', highlights:['規劃角色權限與媒合流程','設計教師及學習者介面','整合 AI 應用與前端開發'] },
   {
     id: 'bibian-01',
     title: '比比昂入口網站',
