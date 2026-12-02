@@ -252,3 +252,7 @@
 .projects-section .practice-card:hover{transform:translateY(-3px)}
 .projects-section .practice-card:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
 .projects-section .practice-card .practice-status{margin-top:12px}
+
+.projects-section .practice-preview{aspect-ratio:16/10;position:relative;background:#182421}
+.projects-section .practice-preview img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.practice-demo-label{position:absolute;right:8px;bottom:8px;background:#071012e8;color:var(--acid);padding:5px 8px;border:1px solid #405244;font:700 10px/1.3 monospace;letter-spacing:.06em;border-radius:3px}
