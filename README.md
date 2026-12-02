@@ -48,7 +48,7 @@ This repository contains my personal portfolio website, featuring professional c
 | --- | --- |
 | Framework | Next.js 16 (App Router), React 19, TypeScript 5.7 |
 | Styling | CSS, Tailwind CSS 4, responsive web design, Noto Sans TC |
-| Personal Lab | HTML, CSS, vanilla JavaScript, Fetch API |
+| Personal Lab | HTML, CSS, vanilla JavaScript, Fetch API, File API, SheetJS |
 | External APIs | Tarot API, FreeHoroscopeAPI, MyMemory |
 | Contact integration | Next.js Route Handler, Google Apps Script, Google Sheets |
 | Deployment | GitHub, Vercel, Vercel Analytics |
@@ -58,7 +58,7 @@ Professional skills also include SCSS, jQuery, WordPress, Git and Figma.
 
 ## Selected work · 精選作品
 
-The portfolio currently contains **13 projects** across three collections: 9 professional case studies and 4 interactive learning demos.
+The portfolio currently contains **14 projects** across three collections: 9 professional case studies and 5 interactive learning demos.
 
 ### Cross-border e-commerce · 比比昂時期作品
 
@@ -86,6 +86,18 @@ Professional case studies document past work; they do not imply ownership of the
 Hands-on experiments in API integration, interactive web development and data presentation. Click a screenshot or demo link to launch the working application.
 
 以下縮圖擷取自實際執行的網頁，點擊即可開啟互動 Demo。
+
+### Excel Merge Studio PRO · Excel 智慧合併與彙整工具
+
+[![Excel Merge Studio PRO dashboard screenshot](public/images/lab/excel-merge.jpg)](https://raypan-portfolio.vercel.app/lab/excel-merge.html)
+
+A browser-based data automation workspace for combining multiple Excel/CSV files, mapping columns, cleaning records, detecting duplicates, joining datasets, generating grouped summaries and exporting reports. Includes a built-in sample dataset, quality dashboard and reusable JSON settings.
+
+支援多檔匯入、垂直合併、水平 Join、分類彙整、資料清洗、資料品質檢測、圖表及 Excel／CSV 匯出。資料在瀏覽器處理，SheetJS 由 CDN 載入；可直接載入內建模擬資料體驗。
+
+**Technologies:** HTML · CSS · JavaScript · SheetJS · File API
+
+[Launch Excel Merge Studio PRO](https://raypan-portfolio.vercel.app/lab/excel-merge.html)
 
 | Star Tarot 2.0 · 星語塔羅 2.0 | Star Stories 2.0 · 星星物語 2.0 |
 | --- | --- |
