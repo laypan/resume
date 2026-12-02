@@ -2,6 +2,7 @@
 import { useLanguage } from '@/components/language-provider'
 import Link from 'next/link'
 import { experiences, skills, projects } from '@/lib/portfolio-data'
+import { practiceProjects } from '@/lib/practice-projects'
 import { WorkGrid } from '@/components/work-grid'
 import { ContactForm } from '@/components/contact-form'
 import { SiteHeader } from '@/components/site-header'
@@ -36,7 +37,7 @@ export default function Home() {
   </section>
   <div className="ticker" aria-hidden="true"><div>CREATIVE DEVELOPMENT <span>✳</span> FRONTEND ENGINEERING <span>✳</span> DESIGN THINKING <span>✳</span> AI APPLICATIONS <span>✳</span></div></div>
   <section className="section projects-section shell" id="projects">
-   <div className="section-heading"><div><p className="eyebrow"><span className="num">01</span> / SELECTED WORK</p><h2>Ideas turned<br/><em>into reality.</em></h2></div><div className="heading-side"><p>{t("每一個作品，都是設計與技術合作的成果。")}<br/>{l("從比比昂跨境電商平台到企業與品牌網站。","From Bibian cross-border commerce to corporate and brand websites.")}</p><span className="count-pill">{String(projects.length).padStart(2,'0')} PROJECTS</span></div></div>
+   <div className="section-heading"><div><p className="eyebrow"><span className="num">01</span> / SELECTED WORK</p><h2>Ideas turned<br/><em>into reality.</em></h2></div><div className="heading-side"><p>{t("每一個作品，都是設計與技術合作的成果。")}<br/>{l("從跨境電商、企業品牌網站到個人技術練習。","From cross-border commerce and brand websites to personal technology experiments.")}</p><span className="count-pill">{String(projects.length+practiceProjects.length).padStart(2,'0')} PROJECTS</span></div></div>
    <WorkGrid />
   </section>
   <section className="section about-section resume-about" id="about"><div className="shell resume-shell">

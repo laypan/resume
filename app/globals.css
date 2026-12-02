@@ -232,3 +232,19 @@
 
 @media(min-width:1101px){.projects-section .work-group-corporate .project-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.projects-section .work-group-corporate .project-card{grid-column:span 2}.projects-section .work-group-corporate .project-card:nth-child(n+4){grid-column:span 3}}
 @media(max-width:760px){.projects-section .work-groups{gap:28px}.projects-section .work-group-header{align-items:start;flex-direction:column;padding:14px;gap:10px}.work-group-meta{flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px}.projects-section .work-group-bibian .project-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Personal Lab — learning prototypes, separate from commercial work */
+.projects-section .work-group-practice .work-group-header{background:linear-gradient(110deg,#192a20,#101b1a)}
+.projects-section .practice-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.projects-section .practice-card:hover{transform:none}
+.practice-visual{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:0;aspect-ratio:16/10;padding:14px;background:linear-gradient(135deg,#192a20,#0c1515);border-bottom:1px solid var(--line);overflow:hidden}
+.practice-index,.practice-focus{font-family:monospace;font-size:11px;letter-spacing:.08em;color:#a9bdb0}
+.practice-symbol{align-self:center;font-size:clamp(36px,5vw,64px);line-height:1;color:var(--acid)}
+.practice-focus{color:var(--acid);overflow-wrap:anywhere}
+.projects-section .practice-card .project-info{padding:14px}
+.projects-section .practice-card .project-info h3{font-size:18px;overflow-wrap:anywhere}
+.projects-section .practice-card .project-info>p{font-size:13px;line-height:1.7;margin:6px 0 12px}
+.projects-section .practice-card .project-tech span{padding:3px 6px;overflow-wrap:anywhere;max-width:100%}
+.practice-status{border-top:1px solid var(--line);margin-top:14px;padding-top:10px;color:#b8c9c0;font-size:12px;line-height:1.5}
+@media(min-width:1101px){.projects-section .practice-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.projects-section .practice-grid{grid-template-columns:minmax(0,1fr)}}
