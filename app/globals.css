@@ -248,3 +248,7 @@
 .practice-status{border-top:1px solid var(--line);margin-top:14px;padding-top:10px;color:#b8c9c0;font-size:12px;line-height:1.5}
 @media(min-width:1101px){.projects-section .practice-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:760px){.projects-section .practice-grid{grid-template-columns:minmax(0,1fr)}}
+
+.projects-section .practice-card:hover{transform:translateY(-3px)}
+.projects-section .practice-card:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+.projects-section .practice-card .practice-status{margin-top:12px}
