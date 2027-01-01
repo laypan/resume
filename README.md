@@ -15,6 +15,8 @@ Cross-border e-commerce · Financial services · Brand websites
 
 </div>
 
+[Muse 更新作品集](#muse-更新作品集)
+
 ## About · 關於我
 
 I am a frontend developer and web designer with over a decade of professional experience across cross-border e-commerce, financial services and digital brand experiences. My current focus is expanding into AI applications, API integration and workflow automation while building on my frontend engineering background.
@@ -58,9 +60,20 @@ Professional skills also include SCSS, jQuery, WordPress, Git and Figma.
 
 ## Selected work · 精選作品
 
-The portfolio currently contains **14 projects** across three collections: 9 professional case studies and 5 interactive learning demos.
+**18 件作品**，手刻 CSS 時期 9 件，應用 AI 時期 9 件（4 件已上線專案、5 件個人練習）。
 
-### Cross-border e-commerce · 比比昂時期作品
+### AI-assisted development · 應用 AI 時期（已上線專案）
+
+| 專案 | 案例與截圖 | 正式站 |
+| --- | --- | --- |
+| Lyngua 一對一線上英語 | [lyngua](https://raypan-portfolio.vercel.app/portfolio/lyngua) | [lyngua.shop](https://lyngua.shop/) |
+| 鈞準檢驗科技 | [precision](https://raypan-portfolio.vercel.app/portfolio/precision) | [precision0520.com](https://precision0520.com/) |
+| 凌群不動產 | [linkrich-new](https://raypan-portfolio.vercel.app/portfolio/linkrich-new) | [www.linkrich.com.tw](https://www.linkrich.com.tw/) |
+| 台南藍天驛站 | [skyblue-new](https://raypan-portfolio.vercel.app/portfolio/skyblue-new) | [skyblue.tw](https://skyblue.tw/) |
+
+### Hand-coded CSS · 手刻 CSS 時期
+
+#### Cross-border e-commerce · 比比昂時期作品
 
 | Project | Case study |
 | --- | --- |
@@ -69,15 +82,15 @@ The portfolio currently contains **14 projects** across three collections: 9 pro
 | 比比昂日本拍賣入口 — Japanese auction portal | [View project](https://raypan-portfolio.vercel.app/portfolio/bibian-03) |
 | 比比昂 隨選即買 頻道 — Buy Now channel | [View project](https://raypan-portfolio.vercel.app/portfolio/bibian-buy-now) |
 
-### Corporate & brand websites · 企業與品牌網站
+#### Corporate & brand websites · 企業與品牌網站
 
 | Project | Case study |
 | --- | --- |
 | 慶峰機械有限公司 | [View project](https://raypan-portfolio.vercel.app/portfolio/ching-feng-machinery) |
 | 阿賢房仲個人品牌網站 | [View project](https://raypan-portfolio.vercel.app/portfolio/ahsien-house) |
 | 簡便貸 | [View project](https://raypan-portfolio.vercel.app/portfolio/ez-loan) |
-| 凌群不動產 | [View project](https://raypan-portfolio.vercel.app/portfolio/linkrich-real-estate) |
-| 台南藍天驛站 | [View project](https://raypan-portfolio.vercel.app/portfolio/skyblue-inn) |
+| 凌群不動產（舊版） | [View project](https://raypan-portfolio.vercel.app/portfolio/linkrich-real-estate) |
+| 台南藍天驛站（舊版） | [View project](https://raypan-portfolio.vercel.app/portfolio/skyblue-inn) |
 
 Professional case studies document past work; they do not imply ownership of the original commercial websites or their brands.
 
@@ -119,6 +132,43 @@ A browser-based data automation workspace for combining multiple Excel/CSV files
 - 塔羅及星座為作品集重建版本，外部 API 可用性依服務商而定，離線資料會明確標示。
 - The drink ordering demo is unofficial and does not submit real orders or write to Google Sheets.
 - 飲料點餐為非官方前端練習，不送出真實訂單；價格僅供示範。
+
+## Muse 更新作品集
+
+此節是作品維護入口。每次先讀根目錄的 `AGENTS.md` 和本節，再以目前分支的資料檔核對作品。網站從 TypeScript 資料檔產生，單改 README 不會更新網頁。
+
+### 可交給 Muse 的指令
+
+> 請依照 laypan/resume 的 README.md「Muse 更新作品集」處理下列正式網址。先比對既有作品，已存在就更新原案例，新作品加入應用 AI 時期的已上線專案。擷取桌機與手機實景、更新中英文介紹和 README 清單，保留舊版案例。完成測試後回報預覽、變更檔案與測試結果。
+>
+> 網址填在這裡。若要直接發布，可加上「測試通過後推送 main，確認 Vercel 部署成功並回報正式案例連結」。
+
+### 1. 判斷新增或更新
+
+- 在 `lib/portfolio-data.ts` 的 `projects` 比對名稱、正式網域、重新導向後的網址及 `id`。同一版本沿用原 ID 和案例網址。新案例使用唯一的小寫英文短名，以連字號分詞。
+- 手刻 CSS 時期收錄既有非 `ai` 案例。凌群舊版 `linkrich-real-estate`、藍天舊版 `skyblue-inn` 保留原圖與內頁。更新正式站時使用 `linkrich-new`、`skyblue-new`。
+- AI 輔助開發的正式站使用 `category: 'ai'`，依陣列順序顯示。先確認正式網站與品牌相符，提案預覽不標記為已上線。AI 輔助開發不代表網站提供 AI 功能。
+- 個人練習另登錄在 `lib/practice-projects.ts`，依現有格式填中英文、狀態與連結。本機 Demo 放在 `public/lab/`，縮圖放在 `public/images/lab/`。
+
+### 2. 擷取公開首頁
+
+1. 用 Playwright 或可用的瀏覽器，在未登入狀態開啟正式網址。桌機用 1440 × 900，手機用 390 × 844，像素倍率 1。分別載入兩個版面，等待字型、主圖和首屏動畫完成。
+2. 檢視兩張截圖，確認沒有錯誤頁、遮罩、缺圖或私人資料。若擷取失敗，保留原有圖片並回報失敗網址。不要拿預覽站或合成圖替代。
+3. 將首屏存成 `public/images/projects/<id>-desktop.jpg` 和 `public/images/projects/<id>-mobile.jpg`。更新既有案例時保留其他內頁圖。若沿用檔名導致快取顯示舊圖，可用版本化檔名並同步更新引用。
+
+### 3. 更新雙語案例
+
+以 `lyngua` 為範例，在 `projects` 填入 `id`、`title`、`category`、`description`、`tech`、`link`、`overview`、`highlights`。技術、角色及成效只採用已確認資料。
+
+- `image` 填 `/images/projects/<id>-desktop.jpg`，`gallery` 收錄手機版及其他細節圖。前端會自動加入封面，路徑不含 `public`。
+- 在 `components/language-provider.tsx` 的 `dictionary` 補上標題、摘要、概述、開發重點及角色的英文翻譯，中文鍵值須與資料一致。
+- `app/portfolio/[id]/page.tsx` 自動產生案例頁。首頁與 `components/work-grid.tsx` 從陣列計算件數。同步更新本文件的清單與件數。
+
+### 4. 驗收與發布
+
+- 先用 `git status` 檢查既有修改。依下方本機開發說明安裝依賴，執行 `pnpm exec tsc --noEmit`、`pnpm build`，用 `pnpm start` 檢查建置結果。
+- 桌機與手機各測中英文、三個篩選按鈕、件數、封面、案例網址、截圖放大與關閉、正式站外連。抽查舊版案例仍可開啟。
+- 只提交本次相關檔案。收到發布指示後，推送至 `main`，核對該次提交的 Vercel 結果，再開啟正式作品集和案例頁確認圖片。回報提交連結、案例網址、測試結果與未完成項目。
 
 ## Getting started · 本機開發
 
@@ -177,6 +227,7 @@ lib/
   practice-projects.ts        # Personal Lab metadata
 public/
   lab/                        # Standalone interactive HTML demos
+  images/projects/            # Case study covers and gallery screenshots
   images/lab/                 # Real demo screenshots
   images/social/              # Social sharing image
 ```
