@@ -9,6 +9,8 @@ export function WorkGrid() {
   const l = (zh: string, en: string) => (locale === 'en' ? en : zh)
 
   const [active, setActive] = useState<'all' | 'css' | 'ai'>('all')
+  const ai = projects.filter(p => p.category === 'ai')
+  const classic = projects.filter(p => p.category !== 'ai')
   const groups = [
     {
       id: 'css',
@@ -18,17 +20,17 @@ export function WorkGrid() {
         '從比比昂的跨境購物流程到企業形象網站，我用 HTML、CSS 和 JavaScript，把設計稿做成能在手機與桌機上操作的網頁。',
         'I turned designs into responsive pages with HTML, CSS and JavaScript, from shopping flows at Bibian to corporate websites.',
       ),
-      count: projects.length,
+      items: classic, count: classic.length,
     },
     {
       id: 'ai',
       title: l('應用 AI 時期', 'AI-assisted development era'),
       label: '02 / AI-ASSISTED DEVELOPMENT',
       description: l(
-        '我用 AI 協助拆解需求、撰寫程式和除錯，從合併 Excel 報表到模擬飲料點餐，把日常需求做成可以直接試用的工具與互動作品。',
-        'I use AI to break down requirements, write code and debug interactive prototypes, from a spreadsheet merger to a drink ordering demo.',
+        '我用 AI 協助拆解需求、撰寫程式和除錯，把這套工作方式用在線上英語平台、企業官網和個人練習。',
+        'I use AI to break down requirements, write code and debug an English learning platform, business websites and personal projects.',
       ),
-      count: practiceProjects.length,
+      items: ai, count: ai.length + practiceProjects.length,
     },
   ] as const
   const filters = [
@@ -83,7 +85,62 @@ export function WorkGrid() {
                 </strong>
               </div>
             </header>
-            {g.id === 'ai' ? (
+            {g.id === 'ai' && <h4 className="work-group-label" style={{marginBottom:16}}>{l('已上線專案','Live projects')}</h4>}
+              <div className={g.id === 'ai' ? 'project-grid practice-grid' : 'project-grid'}>
+                {g.items.map((project, index) => (
+                  <Link
+                    href={'/portfolio/' + project.id}
+                    className="project-card"
+                    key={project.id}
+                  >
+                    <div className="project-visual">
+                      <img
+                        src={project.image}
+                        loading="lazy"
+                        alt={t(project.title)}
+                        className={
+                          project.imageFit === 'contain' ? 'contain' : ''
+                        }
+                      />
+                      <span className="project-hover">
+                        {l('查看作品', 'VIEW CASE STUDY')} ↗
+                      </span>
+                      <span className="visual-corner">↗</span>
+                    </div>
+                    <div className="project-info">
+                      <div className="project-topline">
+                        <span>{t(categoryLabels[project.category])}</span>
+                        <span>
+                          {String(index + 1).padStart(2, '0')} /{' '}
+                          {String(g.items.length).padStart(2, '0')}
+                        </span>
+                      </div>
+                      <h3>
+                        {t(project.title)}
+                        <span>↗</span>
+                      </h3>
+                      <p>{t(project.description)}</p>
+                      {project.role && (
+                        <div className="project-role">
+                          {l('專案角色 / ', 'Role / ')}
+                          {t(project.role)}
+                        </div>
+                      )}
+                      <div className="project-tech">
+                        {project.tech.slice(0, 4).map((tag) => (
+                          <span key={tag}>{tag}</span>
+                        ))}
+                      </div>
+                      <div className="project-cta">
+                        {l('查看作品', 'VIEW CASE STUDY')}{' '}
+                        <span aria-hidden="true">↗</span>
+                      </div>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            {g.id === 'ai' && (<>
+              <h4 className="work-group-label" style={{margin:'36px 0 16px'}}>{l('個人練習與工具','Personal Lab & Tools')}</h4>
               <div className="project-grid practice-grid">
                 {practiceProjects.map((p) => (
                   <a
@@ -126,64 +183,11 @@ export function WorkGrid() {
                   </a>
                 ))}
               </div>
-            ) : (
-              <div className="project-grid">
-                {projects.map((project, index) => (
-                  <Link
-                    href={'/portfolio/' + project.id}
-                    className="project-card"
-                    key={project.id}
-                  >
-                    <div className="project-visual">
-                      <img
-                        src={project.image}
-                        loading="lazy"
-                        alt={t(project.title)}
-                        className={
-                          project.imageFit === 'contain' ? 'contain' : ''
-                        }
-                      />
-                      <span className="project-hover">
-                        {l('查看作品', 'VIEW CASE STUDY')} ↗
-                      </span>
-                      <span className="visual-corner">↗</span>
-                    </div>
-                    <div className="project-info">
-                      <div className="project-topline">
-                        <span>{t(categoryLabels[project.category])}</span>
-                        <span>
-                          {String(index + 1).padStart(2, '0')} /{' '}
-                          {String(projects.length).padStart(2, '0')}
-                        </span>
-                      </div>
-                      <h3>
-                        {t(project.title)}
-                        <span>↗</span>
-                      </h3>
-                      <p>{t(project.description)}</p>
-                      {project.role && (
-                        <div className="project-role">
-                          {l('專案角色 / ', 'Role / ')}
-                          {t(project.role)}
-                        </div>
-                      )}
-                      <div className="project-tech">
-                        {project.tech.slice(0, 4).map((tag) => (
-                          <span key={tag}>{tag}</span>
-                        ))}
-                      </div>
-                      <div className="project-cta">
-                        {l('查看作品', 'VIEW CASE STUDY')}{' '}
-                        <span aria-hidden="true">↗</span>
-                      </div>
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            )}
+            </>            )}
           </section>
         ))}
       </div>
     </>
   )
 }
+

@@ -84,6 +84,94 @@ export const categoryLabels: Record<ProjectCategory, string> = {
 
 export const projects: Project[] = [
   {
+    "id": "lyngua",
+    "title": "Lyngua 一對一線上英語",
+    "category": "ai",
+    "description": "從課程費用、教師介紹到預約試聽，讓家長與學員找到適合的英語課。",
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "RWD",
+      "AI-assisted development"
+    ],
+    "image": "/images/projects/lyngua-desktop.jpg",
+    "link": "https://lyngua.shop/",
+    "overview": "學員可以從學習情境認識課程，查看每堂費用，再決定先認識教師或直接預約試聽。",
+    "highlights": [
+      "用課堂情境示範師生如何練習對話。",
+      "手機首頁優先呈現價格與免費試聽入口。"
+    ],
+    "gallery": [
+      "/images/projects/lyngua-mobile.jpg"
+    ]
+  },
+  {
+    "id": "precision",
+    "title": "鈞準檢驗科技",
+    "category": "ai",
+    "description": "以光學量測設備為主視覺，串起檢測服務、產品資訊與技術諮詢。",
+    "tech": [
+      "Web Design",
+      "RWD",
+      "AI-assisted development"
+    ],
+    "image": "/images/projects/precision-desktop.jpg",
+    "link": "https://precision0520.com/",
+    "overview": "採購人員能從首頁的設備與量測情境進入服務介紹，再依需求查找產品或聯絡團隊。",
+    "highlights": [
+      "以深色背景與高對比文字凸顯量測重點。",
+      "在手機版保留電話與 LINE 諮詢入口。"
+    ],
+    "gallery": [
+      "/images/projects/precision-mobile.jpg"
+    ]
+  },
+  {
+    "id": "linkrich-new",
+    "title": "凌群不動產｜官網改版",
+    "category": "ai",
+    "description": "把房東委託與房客找屋分成兩條路徑，讓訪客依身分找到服務。",
+    "tech": [
+      "HTML",
+      "CSS",
+      "RWD",
+      "AI-assisted development"
+    ],
+    "image": "/images/projects/linkrich-new-desktop.jpg",
+    "link": "https://www.linkrich.com.tw/",
+    "overview": "社會住宅包租代管涉及不同使用者。新版首頁讓房東直接了解委託流程，也讓租客快速開始找屋。",
+    "highlights": [
+      "並列房東與房客的主要操作。",
+      "將常用服務整理成手機上容易點選的捷徑。"
+    ],
+    "gallery": [
+      "/images/projects/linkrich-new-mobile.jpg"
+    ]
+  },
+  {
+    "id": "skyblue-new",
+    "title": "台南藍天驛站｜官網改版",
+    "category": "ai",
+    "description": "從安平民宿實景、房型比較到 LINE 訂房，讓旅客用手機就能規劃住宿。",
+    "tech": [
+      "HTML",
+      "CSS",
+      "RWD",
+      "AI-assisted development"
+    ],
+    "image": "/images/projects/skyblue-new-desktop.jpg",
+    "link": "https://skyblue.tw/",
+    "overview": "旅客先透過照片認識民宿，再依房型與入住需求挑選房間。頁面提供電話和 LINE 兩種訂房方式。",
+    "highlights": [
+      "用實景照片與房型卡片呈現住宿空間。",
+      "集中停車、入住須知與訂房資訊。"
+    ],
+    "gallery": [
+      "/images/projects/skyblue-new-mobile.jpg"
+    ]
+  }
+,
+  {
     id: 'bibian-01',
     title: '比比昂入口網站',
     category: 'bibian',
@@ -269,13 +357,12 @@ export const projects: Project[] = [
   },
   {
     id: 'linkrich-real-estate',
-    title: '凌群不動產',
+    title: '凌群不動產（舊版）',
     category: 'corporate',
     description:
       '以社會住宅包租代管為核心的不動產服務網站，整合物件資訊、服務據點與線上諮詢入口。',
     tech: ['HTML', 'CSS', 'JavaScript', 'RWD'],
     image: '/images/projects/linkrich-real-estate.png',
-    link: 'https://linkrich.com.tw/',
     role: '網頁設計／前端製作',
     overview:
       '凌群不動產網站聚焦政府認證的社會住宅包租代管服務，透過清楚的品牌主張、服務說明與物件資訊，協助房東與房客理解合作流程，並提供服務據點及 LINE 聯絡等諮詢入口。',
@@ -289,13 +376,12 @@ export const projects: Project[] = [
   },
   {
     id: 'skyblue-inn',
-    title: '台南藍天驛站',
+    title: '台南藍天驛站（舊版）',
     category: 'corporate',
     description:
       '結合台南在地旅遊氛圍的民宿形象網站，提供房型介紹、聯絡資訊與線上訂房導流。',
     tech: ['HTML', 'CSS', 'JavaScript', 'RWD'],
     image: '/images/projects/skyblue-inn.png',
-    link: 'https://skyblue.tw/',
     role: '網頁設計／前端製作',
     overview:
       '台南藍天驛站網站以鮮明的海洋主題與民宿實景建立品牌印象，介紹安平民宿的地理位置與周邊景點，並整合房型資訊、聯絡方式及線上訂房入口，協助旅客快速了解住宿特色與完成預訂。',
