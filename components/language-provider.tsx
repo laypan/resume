@@ -23,7 +23,12 @@ const dictionary:Record<string,string>={
   "從安平民宿實景、房型比較到 LINE 訂房，讓旅客用手機就能規劃住宿。": "A mobile-friendly guide to an Anping inn with room photography and LINE booking.",
   "旅客先透過照片認識民宿，再依房型與入住需求挑選房間。頁面提供電話和 LINE 兩種訂房方式。": "Guests can explore the property through photos, compare rooms and contact the inn by phone or LINE.",
   "用實景照片與房型卡片呈現住宿空間。": "Show the property through photos and room cards.",
-  "集中停車、入住須知與訂房資訊。": "Make parking, check-in and booking information easy to find."
+  "集中停車、入住須知與訂房資訊。": "Make parking, check-in and booking information easy to find.",
+  "Ray Pan 個人作品集網站": "Ray Pan Portfolio Website",
+  "整合職涯經歷、專案案例與個人練習，用中英文介面呈現前端與 AI 應用成果。": "A bilingual portfolio bringing together career experience, project case studies and personal lab experiments in frontend and AI-assisted development.",
+  "訪客可依時期篩選作品，進入案例內頁查看截圖與開發重點，也能操作 Personal Lab 並透過表單聯絡。": "Visitors can filter work by period, open case studies with screenshots and development highlights, try the Personal Lab demos and get in touch through the contact form.",
+  "中英文切換與作品分類篩選，件數隨資料自動計算。": "Switch between Chinese and English and filter projects by category, with counts calculated from the data.",
+  "案例內頁提供截圖畫廊與放大瀏覽，聯絡表單串接伺服器端點。": "Case-study pages offer screenshot galleries with enlarged viewing, and the contact form posts to a server-side endpoint."
 ,
   "前端開發": "Frontend Development",
   "網頁設計": "Web Design",
