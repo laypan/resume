@@ -169,6 +169,28 @@ export const projects: Project[] = [
     "gallery": [
       "/images/projects/skyblue-new-mobile.jpg"
     ]
+  },
+  {
+    "id": "raypan-portfolio",
+    "title": "Ray Pan 個人作品集網站",
+    "category": "ai",
+    "description": "整合職涯經歷、專案案例與個人練習，用中英文介面呈現前端與 AI 應用成果。",
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "RWD",
+      "AI-assisted development"
+    ],
+    "image": "/images/projects/raypan-portfolio-desktop.jpg",
+    "link": "https://raypan-portfolio.vercel.app/",
+    "overview": "訪客可依時期篩選作品，進入案例內頁查看截圖與開發重點，也能操作 Personal Lab 並透過表單聯絡。",
+    "highlights": [
+      "中英文切換與作品分類篩選，件數隨資料自動計算。",
+      "案例內頁提供截圖畫廊與放大瀏覽，聯絡表單串接伺服器端點。"
+    ],
+    "gallery": [
+      "/images/projects/raypan-portfolio-mobile.jpg"
+    ]
   }
 ,
   {
