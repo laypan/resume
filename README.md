@@ -60,7 +60,7 @@ Professional skills also include SCSS, jQuery, WordPress, Git and Figma.
 
 ## Selected work · 精選作品
 
-**18 件作品**，手刻 CSS 時期 9 件，應用 AI 時期 9 件（4 件已上線專案、5 件個人練習）。
+**19 件作品**，手刻 CSS 時期 9 件，應用 AI 時期 10 件（5 件已上線專案、5 件個人練習）。
 
 ### AI-assisted development · 應用 AI 時期（已上線專案）
 
@@ -70,6 +70,7 @@ Professional skills also include SCSS, jQuery, WordPress, Git and Figma.
 | 鈞準檢驗科技 | [precision](https://raypan-portfolio.vercel.app/portfolio/precision) | [precision0520.com](https://precision0520.com/) |
 | 凌群不動產 | [linkrich-new](https://raypan-portfolio.vercel.app/portfolio/linkrich-new) | [www.linkrich.com.tw](https://www.linkrich.com.tw/) |
 | 台南藍天驛站 | [skyblue-new](https://raypan-portfolio.vercel.app/portfolio/skyblue-new) | [skyblue.tw](https://skyblue.tw/) |
+| Ray Pan 個人作品集網站 | [raypan-portfolio](https://raypan-portfolio.vercel.app/portfolio/raypan-portfolio) | [raypan-portfolio.vercel.app](https://raypan-portfolio.vercel.app/) |
 
 ### Hand-coded CSS · 手刻 CSS 時期
 
